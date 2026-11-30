@@ -1,5 +1,6 @@
 # Rostar Notes Hub - Full Stack Web Application
 
+
 A modern, production-ready platform for students to share, discover, and collaborate on educational notes with a comprehensive admin dashboard.
 
 ## 🌟 Features
